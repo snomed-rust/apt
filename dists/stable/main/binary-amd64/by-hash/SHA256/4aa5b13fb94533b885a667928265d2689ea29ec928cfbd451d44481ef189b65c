@@ -1,0 +1,22 @@
+Package: snomed
+Version: 0.68.0
+Architecture: amd64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 3580
+Section: science
+Priority: optional
+Homepage: https://github.com/snomed-rust/snomed-rust
+Filename: pool/main/s/snomed/snomed_0.68.0_amd64.deb
+Size: 1211702
+MD5sum: 20efe7fc182baff159853034d65ed343
+SHA1: ee7765e4f992f64204525b9bc09920d11345f112
+SHA256: f6cb3b45500f9210ef35c1ac7ea4c0ecf3c23b42c60189190f8fdaa96267ac11
+SHA512: b70886ade504bb5058e076a5fb9959e1492b618f1b376bd125a59a22b254f6cd4030f8a4cde34e17ec221779e6e4bfc03df6a2d8c551c31442d580b5cfe10dfd
+Description: command-line toolkit for SNOMED CT release files
+ Validates identifiers, loads RF2 releases, evaluates the Expression
+ Constraint Language, classifies OWL axioms, and writes fictional releases.
+ Ships no SNOMED CT content.
+ .
+ SNOMED®, SNOMED CT®, and IHTSDO® are registered trademarks of International
+ Health Terminology Standards Development Organisation (IHTSDO). Use of the
+ trademarks does not constitute endorsement of this product by IHTSDO.

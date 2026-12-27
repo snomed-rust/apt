@@ -1,0 +1,5 @@
+Archive: stable
+Origin: snomed-rust
+Label: snomed-rust
+Component: main
+Architecture: arm64
