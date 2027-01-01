@@ -1,0 +1,91 @@
+Package: snomed
+Version: 0.68.0
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 3374
+Section: science
+Priority: optional
+Homepage: https://github.com/snomed-rust/snomed-rust
+Filename: pool/main/s/snomed/snomed_0.68.0_arm64.deb
+Size: 1140664
+MD5sum: c9e4a91780844aa6776cf1bc28ec455d
+SHA1: 5a468d11de24f8444047b22b33f3a4b504a39f27
+SHA256: af68f9d3ba3ffc538dd778b9198a8acf00e9f15e71f7ec04a849165894575f00
+SHA512: 6608d9f0537e541d38b1257cdddb81b9e80a64293cfcd3311ccdf71abfa0fe0dc1fd09cd850f4a05ed408cb24efc327ca0fcdf00b3c039c2df9496594b5ed69f
+Description: command-line toolkit for SNOMED CT release files
+ Validates identifiers, loads RF2 releases, evaluates the Expression
+ Constraint Language, classifies OWL axioms, and writes fictional releases.
+ Ships no SNOMED CT content.
+ .
+ SNOMED®, SNOMED CT®, and IHTSDO® are registered trademarks of International
+ Health Terminology Standards Development Organisation (IHTSDO). Use of the
+ trademarks does not constitute endorsement of this product by IHTSDO.
+
+Package: snomed
+Version: 0.69.0
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 3360
+Section: science
+Priority: optional
+Homepage: https://github.com/snomed-rust/snomed-rust
+Filename: pool/main/s/snomed/snomed_0.69.0_arm64.deb
+Size: 1149348
+MD5sum: e0832a0aa5624d75f919072f81371ed7
+SHA1: 2e9c9aea25fa1e7539248617aa3aa6dbd4127744
+SHA256: ee213fe92082b0fed0b7f8bc0568cec87e2bccba4cee3d37f026696c8abefd9b
+SHA512: ef45f3e1ca9161d0dec438dc3e157cdf99ae6aefd1e56d50b93270f81bff24feadc58d0955e29385e4383c798b78bc106e5e067f731a4320c56ceca43c9ab968
+Description: command-line toolkit for SNOMED CT release files
+ Validates identifiers, loads RF2 releases, evaluates the Expression
+ Constraint Language, classifies OWL axioms, and writes fictional releases.
+ Ships no SNOMED CT content.
+ .
+ SNOMED®, SNOMED CT®, and IHTSDO® are registered trademarks of International
+ Health Terminology Standards Development Organisation (IHTSDO). Use of the
+ trademarks does not constitute endorsement of this product by IHTSDO.
+
+Package: snomed
+Version: 0.71.0
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 3612
+Section: science
+Priority: optional
+Homepage: https://github.com/snomed-rust/snomed-rust
+Filename: pool/main/s/snomed/snomed_0.71.0_arm64.deb
+Size: 1232262
+MD5sum: 47286422d3df9f63568bb1195abc39b3
+SHA1: 6eb48e81e4efd137b7269d843e3b1b0283d282b4
+SHA256: ca662b0755708ea6c94abace2754a4b01d26ef7116c0c677eea6fd6ccd0d93de
+SHA512: 16cbab84dec9a02fbb80604ae8c460a837ee3165fd1c72865c9f2665cbc42709d04d9f85a1e79a16d73cf9d4e9f66322c39e289c6ac1ca6440022c45e7aec135
+Description: command-line toolkit for SNOMED CT release files
+ Validates identifiers, loads RF2 releases, evaluates the Expression
+ Constraint Language, classifies OWL axioms, and writes fictional releases.
+ Ships no SNOMED CT content.
+ .
+ SNOMED®, SNOMED CT®, and IHTSDO® are registered trademarks of International
+ Health Terminology Standards Development Organisation (IHTSDO). Use of the
+ trademarks does not constitute endorsement of this product by IHTSDO.
+
+Package: snomed
+Version: 0.71.1
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 3612
+Section: science
+Priority: optional
+Homepage: https://github.com/snomed-rust/snomed-rust
+Filename: pool/main/s/snomed/snomed_0.71.1_arm64.deb
+Size: 1232180
+MD5sum: d96f81621f2c16a818b0a599a11f96b7
+SHA1: c0b9dec8cbc56f1a71395aa82de4b7e4b49a802f
+SHA256: 968a3de3292b8f2883d83457929c33fb974800be5fb9095c983d4147e87ae30f
+SHA512: d53f5970aa8bd001ee62180880f81c1f9ede2a7b5da14fbaa3ffbff6b6e8dc7bda7cf0908600f5352cdc2836dbe823b7d1fa87f31bc314c0bbbf1b11dee5bf40
+Description: command-line toolkit for SNOMED CT release files
+ Validates identifiers, loads RF2 releases, evaluates the Expression
+ Constraint Language, classifies OWL axioms, and writes fictional releases.
+ Ships no SNOMED CT content.
+ .
+ SNOMED®, SNOMED CT®, and IHTSDO® are registered trademarks of International
+ Health Terminology Standards Development Organisation (IHTSDO). Use of the
+ trademarks does not constitute endorsement of this product by IHTSDO.

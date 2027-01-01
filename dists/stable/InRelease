@@ -5,30 +5,30 @@ Origin: snomed-rust
 Label: snomed-rust
 Suite: stable
 Codename: stable
-Date: Fri, 01 Jan 2027 07:50:08 UTC
+Date: Fri, 01 Jan 2027 18:23:56 UTC
 Architectures: amd64 arm64
 Components: main
 Acquire-By-Hash: yes
 Description: APT repository for the snomed command-line toolkit
 SHA256:
- c0d82bc79082a44bb1851ab6f4fe7598dbf73b4025b899d53c1fcac8f3f9c85f             3176 main/binary-amd64/Packages
- 4d3ff8c2032d73245afcd9da021607d91df0df58165b4bc35c8d47280d4bbf0a             1126 main/binary-amd64/Packages.gz
+ c466f3a6952f01fd23bd7c5d97d945bc42201285482fefa8040dc0743d59c10c             4235 main/binary-amd64/Packages
+ aeccf912aec5fe16fd8a67cf49345447cc4b94ec7484daf8e45e63d0a52ee2d7             1315 main/binary-amd64/Packages.gz
  c4cec7b00a3602bf2d5f351feb8bc28dc00f7ab63acd169977a1a18c4ddb7892               91 main/binary-amd64/Release
- c2de8758c85cfaa8d8ba3b450dbcf2b7bcdd76617d10ed9cecdc769420e3d551             3176 main/binary-arm64/Packages
- 6b853811a7b214004d95f162a3e251efcc8d7329a238e230b4c4bb6afae38753             1122 main/binary-arm64/Packages.gz
+ 11fdb4b7b4488e9cf923351516d99bab21c5083d627ed331e6394697a4182ab1             4235 main/binary-arm64/Packages
+ 6ec03e2822b5245196d936b123d7bed897b5536217dc09e1bbbd12a1874e0c4f             1316 main/binary-arm64/Packages.gz
  cbd9c2c0ccafc0645c1061c664a0bb07ba462c5426ac9a13426e3b488baa84b0               91 main/binary-arm64/Release
 SHA512:
- 61e889b0e84818c67522f0f534d3e7089567e81c09b1774c0890c44581ac1190f7cbfea97d29f4eb4e823f4846ac495994d1332f723ae702691f85077de9a250             3176 main/binary-amd64/Packages
- d3e010d9cfa877f9ed339abd05e0b2fe014f40cabc594a388e9a73989e1a9f41c632cd74573f931f92a3662e74bd608e541d2396331ad35d26b9fd6d34b42dd9             1126 main/binary-amd64/Packages.gz
+ d9c7cf9c50912c66734251fd09d0ce746fee0843ff55ef2cca060142983e27df90db3954e165766f2ad20f29a2922df57603d5732d639315499fc6df8923c8ed             4235 main/binary-amd64/Packages
+ 1c3ec5604a3b1e111fe201a15a3d5e4f1e8ffce824f0f728fda6ade21e9b518fb3f20fd44e5daf567ca04282cfaaca59b8f3486efab4a8c634509b641f55b85c             1315 main/binary-amd64/Packages.gz
  08d6d32470e68a5fbccd45a954ba80c846d1e9eedc5d05a4a923769d85aae7a79f53fb1fee8a59ac95e56514b293a5c1db63d52e94501bcc82acf0613e6c4d9f               91 main/binary-amd64/Release
- de3bf473cbbfbf02a4156fa8aef6ec30050222459778f9a1d3f46848d6be6f7c19fd4a01d22e41c43cd52f018c6803312ec8456af3bc91db91c405df2b93c479             3176 main/binary-arm64/Packages
- 976e6a1f61f6c0fb5930086a8316feaf1dabb8fd27303f098e03528fff64ce386a035bf1d0e22f02673e314b74f57ac2c3f8feb5618dff633d2fe054ad405b39             1122 main/binary-arm64/Packages.gz
+ 5ac94a4ad69ea690c6bce9d6da6fccd7d08e4e87fc0dc571d6c9e68643d08a2f5538125145b6d55ba0b6f53c30e33ae285764e7decb6f4fe1e137dfe99939443             4235 main/binary-arm64/Packages
+ 33840eeb10ea8523a52946c75c5de6f9ea2beeb2b029713fd0b8aa5ac0ae529a3826af84398cb7961924ee9962fd6b8eef92bd88c6ea43517f3cf9cc08169ec4             1316 main/binary-arm64/Packages.gz
  fbf8cb4a960789adf5bddcd7cc87809610adadb42db7eb72e4a6df4c0763fec691cca3130e7d5ac42a50a28a5e863298f4bcabdb7507d37037943957c4dc00ca               91 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYIADkWIQSCvxEfRHBC0UsIr2jSckwaDjFT/QUCazdasRsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQ0nJMGg4xU/1DPQD/cJs0tLv9JZoxefV5m4N7
-GpDYY+pD28GT/aQT9Qga43cA/1PH+njNYTmSfrseE2fbXBcuYvfs+vQT5Vpb7y1/
-U20P
-=ntlR
+iJEEARYIADkWIQSCvxEfRHBC0UsIr2jSckwaDjFT/QUCazfvPhsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQ0nJMGg4xU/29kwEAryipbQkdbjuVBZlGsU8s
+sZpKtA9Jjv3rxwND1LKuNOMBAKXt8z7uF7S8HFOsu7Kufn8R2IKtqU3ZexYahtFk
+ckYM
+=ZhjE
 -----END PGP SIGNATURE-----

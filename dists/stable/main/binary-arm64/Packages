@@ -66,3 +66,26 @@ Description: command-line toolkit for SNOMED CT release files
  SNOMED®, SNOMED CT®, and IHTSDO® are registered trademarks of International
  Health Terminology Standards Development Organisation (IHTSDO). Use of the
  trademarks does not constitute endorsement of this product by IHTSDO.
+
+Package: snomed
+Version: 0.71.1
+Architecture: arm64
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 3612
+Section: science
+Priority: optional
+Homepage: https://github.com/snomed-rust/snomed-rust
+Filename: pool/main/s/snomed/snomed_0.71.1_arm64.deb
+Size: 1232180
+MD5sum: d96f81621f2c16a818b0a599a11f96b7
+SHA1: c0b9dec8cbc56f1a71395aa82de4b7e4b49a802f
+SHA256: 968a3de3292b8f2883d83457929c33fb974800be5fb9095c983d4147e87ae30f
+SHA512: d53f5970aa8bd001ee62180880f81c1f9ede2a7b5da14fbaa3ffbff6b6e8dc7bda7cf0908600f5352cdc2836dbe823b7d1fa87f31bc314c0bbbf1b11dee5bf40
+Description: command-line toolkit for SNOMED CT release files
+ Validates identifiers, loads RF2 releases, evaluates the Expression
+ Constraint Language, classifies OWL axioms, and writes fictional releases.
+ Ships no SNOMED CT content.
+ .
+ SNOMED®, SNOMED CT®, and IHTSDO® are registered trademarks of International
+ Health Terminology Standards Development Organisation (IHTSDO). Use of the
+ trademarks does not constitute endorsement of this product by IHTSDO.
